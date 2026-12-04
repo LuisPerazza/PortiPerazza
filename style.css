@@ -280,7 +280,6 @@ html,
         text-align: var(--alignment);
         z-index: 1;
         background-color: #000000;
-        background-image: url('');
         background-size: 1280px;
         background-position: center;
         background-repeat: repeat;
@@ -2167,3 +2166,24 @@ html,
         transition: none !important;
         filter: none !important;
     }
+/* Botão de idioma PT / EN */
+#lang-toggle {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 10;
+    padding: 0.4rem 0.8rem;
+    font-family: 'Roboto Mono', monospace;
+    font-size: 0.8rem;
+    letter-spacing: 0.1rem;
+    color: #FFFFFF;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.741);
+    border-radius: 0.25rem;
+    cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+#lang-toggle:hover {
+    background: #FFFFFF;
+    color: #000000;
+}
