@@ -3,6 +3,10 @@
 (function () {
     var textos = {
         pt: {
+            contato_title: 'Contato',
+            contato_txt: 'Tem um projeto ou quer automatizar a sua empresa? Fale comigo.',
+            wa_btn: 'Chamar no WhatsApp',
+            wa_msg: 'Olá, Luis! Vi o seu portfólio e gostaria de conversar.',
             subtitle: '<strong>Técnico em Eletrônica e Eletrotécnica</strong> &amp; <strong>Desenvolvedor de Sistemas</strong>',
             about_title: 'Sobre mim',
             about_1: 'Sou formado em <strong>Eletrotécnica</strong>, trabalho com <strong>Eletrônica</strong> e <strong>impressoras digitais</strong>. Hoje também desenvolvo algumas <strong>automações</strong> para empresas.',
@@ -25,6 +29,10 @@
             to_top: 'Voltar ao topo ↑'
         },
         en: {
+            contato_title: 'Contact',
+            contato_txt: 'Have a project or want to automate your company? Talk to me.',
+            wa_btn: 'Message me on WhatsApp',
+            wa_msg: 'Hi Luis! I saw your portfolio and would like to talk.',
             subtitle: '<strong>Electronics and Electrotechnical Technician</strong> &amp; <strong>Systems Developer</strong>',
             about_title: 'About Me',
             about_1: 'I have a degree in <strong>Electrotechnics</strong>, work with <strong>Electronics</strong> and <strong>digital printers</strong>. Today I also build some <strong>automations</strong> for companies.',
@@ -55,6 +63,8 @@
             var k = el.getAttribute('data-i18n');
             if (t[k] !== undefined) el.innerHTML = t[k];
         });
+        var wa = document.getElementById('wa-btn');
+        if (wa) wa.href = 'https://wa.me/5547996770506?text=' + encodeURIComponent(t.wa_msg);
         try { localStorage.setItem('lang', lang); } catch (e) {}
         atual = lang;
         marcar();

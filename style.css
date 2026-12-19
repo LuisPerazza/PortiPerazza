@@ -2329,3 +2329,45 @@ html[data-theme="light"] #topbar .seg button { color: #000000; }
 html[data-theme="light"] #topbar .seg button + button { border-left-color: rgba(0, 0, 0, 0.741); }
 html[data-theme="light"] #topbar .seg button.on { background: #000000; color: #FFFFFF; }
 html[data-theme="light"] #topbar .seg button:not(.on):hover { background: #EAEAEA; }
+
+/* Aparecer ao rolar */
+.rv { opacity: 0; transform: translateY(1.25rem); transition: opacity 0.6s ease, transform 0.6s ease; }
+.rv.in { opacity: 1; transform: none; }
+
+/* Contato / WhatsApp */
+.wa-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
+    margin: 0; padding: 0.8rem 1.5rem;
+    font-family: 'Roboto Mono', monospace; font-size: 1rem; letter-spacing: 0.05rem;
+    color: #FFFFFF; background: transparent; text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.741); border-radius: 0.25rem;
+    transition: background 0.2s, color 0.2s;
+}
+.wa-btn:hover { background: #FFFFFF; color: #000000; }
+.wa-btn .ti { width: 1.3em; height: 1.3em; }
+.wa-wrap { display: flex; flex-direction: column; align-items: center; gap: 0.75rem; }
+.wa-num { margin: 0; text-align: center; font-family: 'Roboto Mono', monospace; font-size: 0.9rem; color: #8C8C8C; }
+html[data-theme="light"] .wa-btn { color: #000000; border-color: rgba(0, 0, 0, 0.741); }
+html[data-theme="light"] .wa-btn:hover { background: #000000; color: #FFFFFF; }
+html[data-theme="light"] .wa-num { color: #6B6B6B; }
+
+/* Ícones de tecnologia */
+.ti { display: inline-block; width: 1.05em; height: 1.05em; flex: none; background: currentColor;
+      -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
+.projeto .tech { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.chip { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.2rem 0.6rem;
+        font-family: 'Roboto Mono', monospace; font-size: 0.8rem; color: #A6A6A6;
+        border: 1px solid #262626; border-radius: 999px; }
+html[data-theme="light"] .chip { color: #555555; border-color: #D0D0D0; }
+
+/* Selo mais claro: ponto + barra "em obras" */
+.status::before { content: ''; display: inline-block; width: 0.45rem; height: 0.45rem; margin-right: 0.4rem;
+                  border-radius: 50%; background: currentColor; vertical-align: 0.05em; }
+.status.construcao::before { animation: pulsa 1.4s ease-in-out infinite; }
+@keyframes pulsa { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+.obra { height: 4px; margin-top: auto; background: repeating-linear-gradient(-45deg, #FBBF24 0 8px, #2A1A03 8px 16px);
+        background-size: 22.6px 100%; animation: obra 1s linear infinite; opacity: 0.85; }
+@keyframes obra { to { background-position: 22.6px 0; } }
+.projeto-corpo { flex: 1; }
+html[data-theme="light"] .obra { background: repeating-linear-gradient(-45deg, #F59E0B 0 8px, #FEF3C7 8px 16px); background-size: 22.6px 100%; }
+@media (prefers-reduced-motion: reduce) { .obra, .status.construcao::before { animation: none; } }

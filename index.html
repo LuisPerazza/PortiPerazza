@@ -12,7 +12,9 @@
     <meta property="og:url" content="https://luisperazza.github.io/PortiPerazza/"/>
     <meta property="og:image" content="https://luisperazza.github.io/PortiPerazza/Fotos/Eu.jpeg"/>
     <meta name="theme-color" content="#000000"/>
-    <link rel="icon" href="Fotos/Eu.jpeg" type="image/jpeg"/>
+    <link rel="icon" type="image/png" sizes="32x32" href="Fotos/favicon-32.png"/>
+    <link rel="icon" type="image/png" sizes="64x64" href="Fotos/favicon-64.png"/>
+    <link rel="apple-touch-icon" href="Fotos/apple-touch-icon.png"/>
     <link href="https://fonts.googleapis.com/css?family=Roboto+Mono:500,500italic,400,400italic,300,300italic,700,700italic%7CInter:200,200italic,400,400italic" rel="stylesheet" type="text/css" />
     <script>try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
     <link rel="stylesheet" href="style.css?v=c245c7a">
@@ -88,7 +90,7 @@
                 <div class="projeto-corpo">
                     <div class="projeto-topo"><h3>Ripfire Studio</h3><span class="status pronto" data-i18n="st_pronto">Pronto</span></div>
                     <p data-i18n="p_ripfire"></p>
-                    <p class="tech">Python · FastAPI · Supabase · JavaScript</p>
+                    <div class="tech"><span class="chip"><i class="ti" style="--i:url(Fotos/tech/python.svg)"></i>Python</span><span class="chip"><i class="ti" style="--i:url(Fotos/tech/fastapi.svg)"></i>FastAPI</span><span class="chip"><i class="ti" style="--i:url(Fotos/tech/supabase.svg)"></i>Supabase</span><span class="chip"><i class="ti" style="--i:url(Fotos/tech/javascript.svg)"></i>JavaScript</span></div>
                     <a class="projeto-link" href="https://ripfirestudio.com.br/" target="_blank" rel="noopener"><span data-i18n="visitar">Visitar site</span> ↗</a>
                 </div>
             </article>
@@ -97,26 +99,39 @@
                 <div class="projeto-corpo">
                     <div class="projeto-topo"><h3>DTF Auto</h3><span class="status construcao" data-i18n="st_construcao">Em construção</span></div>
                     <p data-i18n="p_dtf"></p>
-                    <p class="tech">Python · FastAPI · Supabase</p>
+                    <div class="tech"><span class="chip"><i class="ti" style="--i:url(Fotos/tech/python.svg)"></i>Python</span><span class="chip"><i class="ti" style="--i:url(Fotos/tech/fastapi.svg)"></i>FastAPI</span><span class="chip"><i class="ti" style="--i:url(Fotos/tech/supabase.svg)"></i>Supabase</span></div>
                 </div>
+            <div class="obra" aria-hidden="true"></div>
             </article>
             <article class="projeto">
                 <div class="projeto-logo jp"><img src="Fotos/projetos/jp-cursos.svg" alt=""><span>JP Cursos</span></div>
                 <div class="projeto-corpo">
                     <div class="projeto-topo"><h3>JP Cursos</h3><span class="status construcao" data-i18n="st_construcao">Em construção</span></div>
                     <p data-i18n="p_jp"></p>
-                    <p class="tech">Python · Flask · Supabase</p>
+                    <div class="tech"><span class="chip"><i class="ti" style="--i:url(Fotos/tech/python.svg)"></i>Python</span><span class="chip"><i class="ti" style="--i:url(Fotos/tech/flask.svg)"></i>Flask</span><span class="chip"><i class="ti" style="--i:url(Fotos/tech/supabase.svg)"></i>Supabase</span></div>
                 </div>
+            <div class="obra" aria-hidden="true"></div>
             </article>
             <article class="projeto">
                 <div class="projeto-logo visar"><img src="Fotos/projetos/visar.jpg" alt="Visar Comunicação Visual"></div>
                 <div class="projeto-corpo">
                     <div class="projeto-topo"><h3>Visar Comunicação Visual</h3><span class="status construcao" data-i18n="st_construcao">Em construção</span></div>
                     <p data-i18n="p_visar"></p>
-                    <p class="tech">HTML · CSS · JavaScript</p>
+                    <div class="tech"><span class="chip"><i class="ti" style="--i:url(Fotos/tech/html5.svg)"></i>HTML</span><span class="chip"><i class="ti" style="--i:url(Fotos/tech/css.svg)"></i>CSS</span><span class="chip"><i class="ti" style="--i:url(Fotos/tech/javascript.svg)"></i>JavaScript</span></div>
                     <a class="projeto-link" href="https://luisperazza.github.io/visar/" target="_blank" rel="noopener"><span data-i18n="visitar">Visitar site</span> ↗</a>
                 </div>
+            <div class="obra" aria-hidden="true"></div>
             </article>
+        </div>
+
+        <hr id="divider04" class="style1 full">
+        <h2 id="text07" class="style4" data-i18n="contato_title">Contato</h2>
+        <p id="text08" class="style2" data-i18n="contato_txt">Tem um projeto ou quer automatizar a sua empresa? Fale comigo.</p>
+        <div class="wa-wrap">
+            <a id="wa-btn" class="wa-btn" href="https://wa.me/5547996770506" target="_blank" rel="noopener">
+            <i class="ti" style="--i:url(Fotos/tech/whatsapp.svg)"></i><span data-i18n="wa_btn">Chamar no WhatsApp</span>
+        </a>
+            <p class="wa-num">(47) 99677-0506</p>
         </div>
 
         <hr id="divider01" class="style1 full">
@@ -149,5 +164,6 @@
 </nav>
 <script src="i18n.js?v=c245c7a"></script>
 <script src="scripts.js"></script>
+<script src="efeitos.js?v=x"></script>
 </body>
 </html>
