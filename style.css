@@ -2333,3 +2333,9 @@ p.style2, .projeto p { font-family: 'Inter', sans-serif; font-size: 1.1rem; font
 .projeto p.tech { font-size: 0.85rem; }
 .status { font-size: 0.78rem; }
 .projeto-link { font-size: 0.9rem; }
+
+/* Botões estáticos: ficam no topo da página e rolam junto */
+#lang-toggle, #theme-toggle { position: absolute; }
+@media (max-width: 736px) {
+    body { padding-top: 3.5rem; }
+}
