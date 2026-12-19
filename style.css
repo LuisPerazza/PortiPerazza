@@ -2299,3 +2299,29 @@ html[data-theme="light"] .buttons.style3 .button { background-color: rgba(0, 0, 
 html[data-theme="light"] .buttons.style3 li a svg { fill: #FFFFFF; }
 html[data-theme="light"] .projeto-logo { background: #111111; border-bottom-color: #D9D9D9; }
 html[data-theme="light"] .projeto-logo.jp span { color: #FFFFFF; }
+
+/* Letras maiores, no mesmo padrão dos cards de projetos */
+p.style2 {
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.65;
+    letter-spacing: 0;
+    color: #A6A6A6;
+}
+p.style2 strong, p.style2 a { color: #FFFFFF; font-weight: 500; }
+html[data-theme="light"] p.style2 { color: #555555; }
+html[data-theme="light"] p.style2 strong, html[data-theme="light"] p.style2 a { color: #111111; }
+#text02 { font-size: 1.1rem; }
+.projeto h3 { font-size: 1.15rem; }
+.projeto p { font-size: 1rem; }
+.projeto p.tech { font-size: 0.8rem; }
+.status { font-size: 0.75rem; }
+.projeto-link { font-size: 0.85rem; }
+#lang-toggle, #theme-toggle { font-size: 0.85rem; }
+h1.style1, h2.style1, h3.style1, p.style1,
+h1.style4, h2.style4, h3.style4, p.style4 { color: #FFFFFF; }
+html[data-theme="light"] h1.style1, html[data-theme="light"] h2.style1,
+html[data-theme="light"] h3.style1, html[data-theme="light"] p.style1,
+html[data-theme="light"] h1.style4, html[data-theme="light"] h2.style4,
+html[data-theme="light"] h3.style4, html[data-theme="light"] p.style4 { color: #111111; }
