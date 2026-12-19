@@ -2167,7 +2167,8 @@ html,
         filter: none !important;
     }
 /* Botão de idioma PT / EN */
-#lang-toggle {
+#lang-toggle,
+#theme-toggle {
     position: fixed;
     top: 1rem;
     right: 1rem;
@@ -2183,7 +2184,8 @@ html,
     cursor: pointer;
     transition: background-color 0.25s ease, color 0.25s ease;
 }
-#lang-toggle:hover {
+#lang-toggle:hover,
+#theme-toggle:hover {
     background: #FFFFFF;
     color: #000000;
 }
@@ -2256,3 +2258,44 @@ html,
 @media (max-width: 736px) {
     .projetos { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Botão de tema: ao lado do botão de idioma */
+#theme-toggle { right: 4.6rem; }
+
+/* Tema claro */
+html[data-theme="light"] body,
+html[data-theme="light"] #main,
+html[data-theme="light"] body:after { background-color: #FFFFFF; }
+html[data-theme="light"] h1.style1, html[data-theme="light"] h2.style1,
+html[data-theme="light"] h3.style1, html[data-theme="light"] p.style1,
+html[data-theme="light"] h1.style4, html[data-theme="light"] h2.style4,
+html[data-theme="light"] h3.style4, html[data-theme="light"] p.style4 { color: #111111; }
+html[data-theme="light"] p.style2 { color: #555555; }
+html[data-theme="light"] p.style2 strong, html[data-theme="light"] p.style2 a { color: #111111; }
+html[data-theme="light"] hr.style1:before { border-top-color: rgba(0, 0, 0, 0.25); }
+html[data-theme="light"] .image.style1 .frame,
+html[data-theme="light"] .image.style2 .frame { border-color: rgba(0, 0, 0, 0.741); }
+html[data-theme="light"] .buttons.style1 .button,
+html[data-theme="light"] .icons.style1 a { background-color: rgba(0, 0, 0, 0.9); color: #FFFFFF; }
+html[data-theme="light"] .buttons.style1 li a svg,
+html[data-theme="light"] .icons.style1 a svg { fill: #FFFFFF; }
+html[data-theme="light"] #lang-toggle,
+html[data-theme="light"] #theme-toggle,
+html[data-theme="light"] .projeto-link { color: #000000; border-color: rgba(0, 0, 0, 0.741); }
+html[data-theme="light"] #lang-toggle:hover,
+html[data-theme="light"] #theme-toggle:hover,
+html[data-theme="light"] .projeto-link:hover { background: #000000; color: #FFFFFF; }
+html[data-theme="light"] .projeto { background: #F5F5F5; border-color: #D9D9D9; }
+html[data-theme="light"] .projeto:hover { border-color: #888888; }
+html[data-theme="light"] .projeto-logo { background: #EAEAEA; border-bottom-color: #D9D9D9; }
+html[data-theme="light"] .projeto-logo.visar { background: #000000; }
+html[data-theme="light"] .projeto-logo.jp span { color: #111111; }
+html[data-theme="light"] .projeto h3 { color: #111111; }
+html[data-theme="light"] .projeto p { color: #555555; }
+html[data-theme="light"] .projeto p.tech { color: #6B6B6B; }
+html[data-theme="light"] .status.pronto { color: #166534; border-color: #86EFAC; background: #DCFCE7; }
+html[data-theme="light"] .status.construcao { color: #92400E; border-color: #FCD34D; background: #FEF3C7; }
+html[data-theme="light"] .buttons.style3 .button { background-color: rgba(0, 0, 0, 0.9); color: #FFFFFF; }
+html[data-theme="light"] .buttons.style3 li a svg { fill: #FFFFFF; }
+html[data-theme="light"] .projeto-logo { background: #111111; border-bottom-color: #D9D9D9; }
+html[data-theme="light"] .projeto-logo.jp span { color: #FFFFFF; }

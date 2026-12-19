@@ -3,6 +3,8 @@
 (function () {
     var textos = {
         pt: {
+            theme_light: 'CLARO',
+            theme_dark: 'ESCURO',
             subtitle: '<strong>Técnico em Eletrônica e Eletrotécnica</strong> &amp; <strong>Desenvolvedor de Sistemas</strong>',
             about_title: 'Sobre mim',
             about_1: 'Sou formado em <strong>Eletrotécnica</strong>, trabalho com <strong>Eletrônica</strong> e <strong>impressoras digitais</strong>. Hoje também desenvolvo algumas <strong>automações</strong> para empresas.',
@@ -25,6 +27,8 @@
             to_top: 'Voltar ao topo ↑'
         },
         en: {
+            theme_light: 'LIGHT',
+            theme_dark: 'DARK',
             subtitle: '<strong>Electronics and Electrotechnical Technician</strong> &amp; <strong>Systems Developer</strong>',
             about_title: 'About Me',
             about_1: 'I have a degree in <strong>Electrotechnics</strong>, work with <strong>Electronics</strong> and <strong>digital printers</strong>. Today I also build some <strong>automations</strong> for companies.',
@@ -59,12 +63,30 @@
         if (btn) btn.textContent = lang === 'pt' ? 'EN' : 'PT';
         try { localStorage.setItem('lang', lang); } catch (e) {}
         atual = lang;
+        rotuloTema();
+    }
+
+    function rotuloTema() {
+        var b = document.getElementById('theme-toggle');
+        if (!b) return;
+        var claro = document.documentElement.getAttribute('data-theme') === 'light';
+        b.textContent = textos[atual][claro ? 'theme_dark' : 'theme_light'];
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.setAttribute('content', claro ? '#FFFFFF' : '#000000');
     }
 
     var atual = 'pt', salvo = null;
     try { salvo = localStorage.getItem('lang'); } catch (e) {}
     var inicial = salvo || ((navigator.language || 'pt').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en');
     aplicar(inicial);
+
+    document.getElementById('theme-toggle').addEventListener('click', function () {
+        var claro = document.documentElement.getAttribute('data-theme') === 'light';
+        if (claro) document.documentElement.removeAttribute('data-theme');
+        else document.documentElement.setAttribute('data-theme', 'light');
+        try { localStorage.setItem('theme', claro ? 'dark' : 'light'); } catch (e) {}
+        rotuloTema();
+    });
 
     document.getElementById('lang-toggle').addEventListener('click', function () {
         aplicar(atual === 'pt' ? 'en' : 'pt');
