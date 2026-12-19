@@ -2325,3 +2325,11 @@ html[data-theme="light"] h1.style1, html[data-theme="light"] h2.style1,
 html[data-theme="light"] h3.style1, html[data-theme="light"] p.style1,
 html[data-theme="light"] h1.style4, html[data-theme="light"] h2.style4,
 html[data-theme="light"] h3.style4, html[data-theme="light"] p.style4 { color: #111111; }
+
+/* Mais um pouco maiores, mesmo padrão em Sobre mim, subtítulo e projetos */
+p.style2, .projeto p { font-family: 'Inter', sans-serif; font-size: 1.1rem; font-weight: 400; line-height: 1.65; }
+#text02 { font-size: 1.25rem; }
+.projeto h3 { font-size: 1.2rem; }
+.projeto p.tech { font-size: 0.85rem; }
+.status { font-size: 0.78rem; }
+.projeto-link { font-size: 0.9rem; }
