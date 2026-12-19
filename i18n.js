@@ -3,8 +3,6 @@
 (function () {
     var textos = {
         pt: {
-            theme_light: 'CLARO',
-            theme_dark: 'ESCURO',
             subtitle: '<strong>Técnico em Eletrônica e Eletrotécnica</strong> &amp; <strong>Desenvolvedor de Sistemas</strong>',
             about_title: 'Sobre mim',
             about_1: 'Sou formado em <strong>Eletrotécnica</strong>, trabalho com <strong>Eletrônica</strong> e <strong>impressoras digitais</strong>. Hoje também desenvolvo algumas <strong>automações</strong> para empresas.',
@@ -27,8 +25,6 @@
             to_top: 'Voltar ao topo ↑'
         },
         en: {
-            theme_light: 'LIGHT',
-            theme_dark: 'DARK',
             subtitle: '<strong>Electronics and Electrotechnical Technician</strong> &amp; <strong>Systems Developer</strong>',
             about_title: 'About Me',
             about_1: 'I have a degree in <strong>Electrotechnics</strong>, work with <strong>Electronics</strong> and <strong>digital printers</strong>. Today I also build some <strong>automations</strong> for companies.',
@@ -59,36 +55,44 @@
             var k = el.getAttribute('data-i18n');
             if (t[k] !== undefined) el.innerHTML = t[k];
         });
-        var btn = document.getElementById('lang-toggle');
-        if (btn) btn.textContent = lang === 'pt' ? 'EN' : 'PT';
         try { localStorage.setItem('lang', lang); } catch (e) {}
         atual = lang;
-        rotuloTema();
+        marcar();
     }
 
-    function rotuloTema() {
-        var b = document.getElementById('theme-toggle');
-        if (!b) return;
-        var claro = document.documentElement.getAttribute('data-theme') === 'light';
-        b.textContent = textos[atual][claro ? 'theme_dark' : 'theme_light'];
+    function aplicarTema(tema) {
+        if (tema === 'light') document.documentElement.setAttribute('data-theme', 'light');
+        else document.documentElement.removeAttribute('data-theme');
+        try { localStorage.setItem('theme', tema); } catch (e) {}
         var m = document.querySelector('meta[name="theme-color"]');
-        if (m) m.setAttribute('content', claro ? '#FFFFFF' : '#000000');
+        if (m) m.setAttribute('content', tema === 'light' ? '#FFFFFF' : '#000000');
+        marcar();
+    }
+
+    function marcar() {
+        var tema = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+        document.querySelectorAll('#topbar [data-lang]').forEach(function (b) {
+            var on = b.getAttribute('data-lang') === atual;
+            b.classList.toggle('on', on);
+            b.setAttribute('aria-pressed', on);
+        });
+        document.querySelectorAll('#topbar [data-tema]').forEach(function (b) {
+            var on = b.getAttribute('data-tema') === tema;
+            b.classList.toggle('on', on);
+            b.setAttribute('aria-pressed', on);
+        });
     }
 
     var atual = 'pt', salvo = null;
     try { salvo = localStorage.getItem('lang'); } catch (e) {}
     var inicial = salvo || ((navigator.language || 'pt').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en');
     aplicar(inicial);
+    aplicarTema(document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark');
 
-    document.getElementById('theme-toggle').addEventListener('click', function () {
-        var claro = document.documentElement.getAttribute('data-theme') === 'light';
-        if (claro) document.documentElement.removeAttribute('data-theme');
-        else document.documentElement.setAttribute('data-theme', 'light');
-        try { localStorage.setItem('theme', claro ? 'dark' : 'light'); } catch (e) {}
-        rotuloTema();
+    document.querySelectorAll('#topbar [data-lang]').forEach(function (b) {
+        b.addEventListener('click', function () { aplicar(b.getAttribute('data-lang')); });
     });
-
-    document.getElementById('lang-toggle').addEventListener('click', function () {
-        aplicar(atual === 'pt' ? 'en' : 'pt');
+    document.querySelectorAll('#topbar [data-tema]').forEach(function (b) {
+        b.addEventListener('click', function () { aplicarTema(b.getAttribute('data-tema')); });
     });
 })();

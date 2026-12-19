@@ -137,8 +137,16 @@
     </div>
 </div>
 
-<button id="theme-toggle" type="button" aria-label="Mudar tema / Change theme">CLARO</button>
-<button id="lang-toggle" type="button" aria-label="Mudar idioma / Change language">EN</button>
+<nav id="topbar" aria-label="Preferências">
+    <div class="seg" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="pt">PT</button>
+        <button type="button" data-lang="en">EN</button>
+    </div>
+    <div class="seg" role="group" aria-label="Tema / Theme">
+        <button type="button" data-tema="light" aria-label="Claro / Light">&#9728;</button>
+        <button type="button" data-tema="dark" aria-label="Escuro / Dark">&#9790;</button>
+    </div>
+</nav>
 <script src="i18n.js?v=af19212"></script>
 <script src="scripts.js"></script>
 </body>
