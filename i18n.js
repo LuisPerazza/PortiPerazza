@@ -3,10 +3,10 @@
 (function () {
     var textos = {
         pt: {
-            subtitle: '<strong>Técnico em Eletrônica e Eletrotécnica</strong> &amp; <strong>Aprendendo Programação</strong>',
+            subtitle: '<strong>Técnico em Eletrônica e Eletrotécnica</strong> &amp; <strong>Desenvolvedor de Sistemas</strong>',
             about_title: 'Sobre mim',
-            about_1: 'Sou formado em <strong>Eletrotécnica</strong> e trabalho com <strong>Eletrônica</strong>. Atualmente sou <strong>Técnico em Desenvolvimento de Sistemas</strong>.',
-            about_2: 'Busco conhecimento na área de <strong>Programação</strong> para me aperfeiçoar e trabalhar com isso no futuro.',
+            about_1: 'Sou formado em <strong>Eletrotécnica</strong>, trabalho com <strong>Eletrônica</strong> e <strong>impressoras digitais</strong>. Hoje também desenvolvo algumas <strong>automações</strong> para empresas.',
+            about_2: 'Abaixo temos alguns dos meus últimos projetos: <strong>Ripfire Studio</strong> é o primeiro cliente do <strong>DTF Auto</strong>. Buscando melhorias e automatizando empresas.',
             learn_title: 'O que busco aprender?',
             html: 'HTML é uma linguagem de marcação usada para construir páginas web.',
             css: 'CSS (Cascading Style Sheets) é o mecanismo para adicionar estilo a uma página web.',
@@ -25,10 +25,10 @@
             to_top: 'Voltar ao topo ↑'
         },
         en: {
-            subtitle: '<strong>Electronics and Electrotechnical Technician</strong> &amp; <strong>Learning Programming</strong>',
+            subtitle: '<strong>Electronics and Electrotechnical Technician</strong> &amp; <strong>Systems Developer</strong>',
             about_title: 'About Me',
-            about_1: 'I have a degree in <strong>Electrotechnics</strong> and work with <strong>Electronics</strong>. I am currently a <strong>Systems Development Technician</strong>.',
-            about_2: 'I am looking for knowledge in the area of <strong>Programming</strong> to improve myself and work with it in the future.',
+            about_1: 'I have a degree in <strong>Electrotechnics</strong>, work with <strong>Electronics</strong> and <strong>digital printers</strong>. Today I also build some <strong>automations</strong> for companies.',
+            about_2: 'Below are some of my latest projects: <strong>Ripfire Studio</strong> is the first client of <strong>DTF Auto</strong>. Looking for improvements and automating companies.',
             learn_title: 'What do I seek to learn?',
             html: 'HTML is a markup language used to build web pages.',
             css: 'Cascading Style Sheets is a mechanism for adding styles to a web page.',
