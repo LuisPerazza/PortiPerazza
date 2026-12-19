@@ -2245,12 +2245,14 @@ html,
     padding: 0.5rem 0.9rem;
     font-family: 'Roboto Mono', monospace;
     font-size: 0.8rem;
-    color: #000000;
-    background: #FFFFFF;
+    color: #FFFFFF;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.741);
     border-radius: 0.25rem;
     text-decoration: none;
+    transition: background 0.2s, color 0.2s;
 }
-.projeto-link:hover { background: #D9D9D9; }
+.projeto-link:hover { background: #FFFFFF; color: #000000; }
 @media (max-width: 736px) {
     .projetos { grid-template-columns: minmax(0, 1fr); }
 }
