@@ -2354,3 +2354,12 @@ html[data-theme="light"] .chip { color: #555555; border-color: #D0D0D0; }
 .projeto-corpo { flex: 1; }
 html[data-theme="light"] .obra { background: repeating-linear-gradient(-45deg, #F59E0B 0 8px, #FEF3C7 8px 16px); background-size: 22.6px 100%; }
 @media (prefers-reduced-motion: reduce) { .obra, .status.construcao::before { animation: none; } }
+
+/* Selo "Pronto" verde brilhando */
+.status.pronto { box-shadow: 0 0 0.6rem rgba(74, 222, 128, 0.55); animation: brilha 2s ease-in-out infinite; }
+.status.pronto::before { box-shadow: 0 0 0.45rem 0.1rem #4ADE80; animation: brilha-ponto 2s ease-in-out infinite; }
+@keyframes brilha { 0%, 100% { box-shadow: 0 0 0.35rem rgba(74, 222, 128, 0.35); } 50% { box-shadow: 0 0 1rem 0.1rem rgba(74, 222, 128, 0.85); } }
+@keyframes brilha-ponto { 0%, 100% { box-shadow: 0 0 0.25rem #4ADE80; } 50% { box-shadow: 0 0 0.6rem 0.15rem #4ADE80; } }
+html[data-theme="light"] .status.pronto { animation-name: brilha-claro; }
+@keyframes brilha-claro { 0%, 100% { box-shadow: 0 0 0.3rem rgba(22, 163, 74, 0.3); } 50% { box-shadow: 0 0 0.9rem 0.1rem rgba(22, 163, 74, 0.65); } }
+@media (prefers-reduced-motion: reduce) { .status.pronto, .status.pronto::before { animation: none; } }
