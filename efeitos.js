@@ -3,7 +3,7 @@
 
     /* Aparecer suave ao rolar (só o que está abaixo da primeira tela) */
     if ('IntersectionObserver' in window && !reduzir) {
-        var alvos = document.querySelectorAll('hr.style1, h2.style4, p.style2, .projeto, #icons02, #buttons02');
+        var alvos = document.querySelectorAll('hr.style1, h2.style4, p.style2, .projeto, .cv-wrap, #icons02, #buttons02');
         var io = new IntersectionObserver(function (itens) {
             itens.forEach(function (it) {
                 if (!it.isIntersecting) return;

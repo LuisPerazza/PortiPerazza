@@ -3,6 +3,7 @@
 (function () {
     var textos = {
         pt: {
+            cv_btn: 'Baixar currículo',
             subtitle: '<strong>Técnico em Eletrônica e Eletrotécnica</strong> &amp; <strong>Desenvolvedor de Sistemas</strong>',
             about_title: 'Sobre mim',
             about_1: 'Sou formado em <strong>Eletrotécnica</strong>, trabalho com <strong>Eletrônica</strong> e <strong>impressoras digitais</strong>. Hoje também desenvolvo algumas <strong>automações</strong> para empresas.',
@@ -25,6 +26,7 @@
             to_top: 'Voltar ao topo ↑'
         },
         en: {
+            cv_btn: 'Download résumé',
             subtitle: '<strong>Electronics and Electrotechnical Technician</strong> &amp; <strong>Systems Developer</strong>',
             about_title: 'About Me',
             about_1: 'I have a degree in <strong>Electrotechnics</strong>, work with <strong>Electronics</strong> and <strong>digital printers</strong>. Today I also build some <strong>automations</strong> for companies.',
@@ -55,6 +57,8 @@
             var k = el.getAttribute('data-i18n');
             if (t[k] !== undefined) el.innerHTML = t[k];
         });
+        var cv = document.getElementById('cv-btn');
+        if (cv) cv.href = lang === 'pt' ? 'Curriculo_Luis_Perazza.pdf' : 'Resume_Luis_Perazza.pdf';
         try { localStorage.setItem('lang', lang); } catch (e) {}
         atual = lang;
         marcar();
