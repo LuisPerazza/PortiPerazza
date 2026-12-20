@@ -58,7 +58,7 @@
             if (t[k] !== undefined) el.innerHTML = t[k];
         });
         var cv = document.getElementById('cv-btn');
-        if (cv) cv.href = lang === 'pt' ? 'Curriculo_Luis_Perazza.pdf' : 'Resume_Luis_Perazza.pdf';
+        if (cv) cv.href = lang === 'pt' ? 'docs/Curriculo_Luis_Perazza.pdf' : 'docs/Resume_Luis_Perazza.pdf';
         try { localStorage.setItem('lang', lang); } catch (e) {}
         atual = lang;
         marcar();
